@@ -23,7 +23,7 @@
     "@angular/platform-browser": "^19.0.4",
     "@angular/platform-browser-dynamic": "^19.0.4",
     "@angular/router": "^19.0.4",
-    "@faker-js/faker": "^9.3.0",
+    "@faker-js/faker": "^10.6.0",
     "@taiga-ui/addon-charts": "^4.18.0",
     "@taiga-ui/addon-commerce": "^4.18.0",
     "@taiga-ui/addon-doc": "^4.18.0",
